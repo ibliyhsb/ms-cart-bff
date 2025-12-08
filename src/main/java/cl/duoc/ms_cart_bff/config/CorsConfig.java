@@ -16,9 +16,9 @@ public class CorsConfig {
         // Permitir credenciales
         config.setAllowCredentials(true);
         
-        // Agregar orígenes permitidos
-        config.addAllowedOrigin("http://localhost:5173");
-        config.addAllowedOrigin("https://dsy-1104-faguas-rojas.vercel.app");
+        // Agregar orígenes permitidos (usando addAllowedOriginPattern por compatibilidad con allowCredentials)
+        config.addAllowedOriginPattern("http://localhost:5173");
+        config.addAllowedOriginPattern("https://dsy-1104-faguas-rojas.vercel.app");
         
         // Permitir todos los headers
         config.addAllowedHeader("*");
