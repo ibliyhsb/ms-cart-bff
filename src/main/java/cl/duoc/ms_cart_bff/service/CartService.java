@@ -14,11 +14,11 @@ public class CartService {
     CartBsFeingClient cartBsFeingClient;
 
     public ResponseEntity<?> getCartById(Long idCart) {
-        return ResponseEntity.ok(cartBsFeingClient.getCartById(idCart));
+        return cartBsFeingClient.getCartById(idCart);
     }
 
     public ResponseEntity<?> getByCustomerId(Long customerId) {
-        return ResponseEntity.ok(cartBsFeingClient.getByCustomerId(customerId));
+        return cartBsFeingClient.getByCustomerId(customerId);
     }
 
     public ResponseEntity<String> insertCart(Long idCustomer) {
