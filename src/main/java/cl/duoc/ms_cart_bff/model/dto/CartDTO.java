@@ -15,18 +15,26 @@ import lombok.ToString;
 @Getter
 @Setter
 @ToString
-
 public class CartDTO {
 
     @JsonProperty(value = "id_cart")
-     private Long idCart;
+    private Long idCart;
 
     @JsonProperty(value = "id_customer")
-     private Long idCustomer;
+    private Long idCustomer;
 
-    @JsonProperty(value = "Products")
-     private List<String> products;
+    @JsonProperty(value = "items")
+    private List<CartItemDTO> items;
+
+    @JsonProperty(value = "subtotal")
+    private Double subtotal;
+
+    @JsonProperty(value = "discount")
+    private Double discount;
 
     @JsonProperty(value = "total")
-     private int total;
+    private Double total;
+
+    @JsonProperty(value = "appliedCoupon")
+    private String appliedCoupon;
 }
